@@ -1,7 +1,0 @@
-
-
-class Config:
-    device = "cuda"
-
-
-
