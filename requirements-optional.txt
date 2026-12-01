@@ -1,0 +1,2 @@
+# Optional NVIDIA GPU board telemetry in profile_cs3demu_stride8.py
+nvidia-ml-py>=12
